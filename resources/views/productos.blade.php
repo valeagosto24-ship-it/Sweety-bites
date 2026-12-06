@@ -6,14 +6,18 @@
     <h2>Todos nuestros productos</h2>
 
      @foreach ($modulos as $modulos)
-        <li>{{ $modulos }}</li>
+        <div class="filtros">
+            <button type= "buttom"> {{ $modulos }}</button>
+        </div>
     @endforeach
 <br>
 
     @foreach ($productos as $producto)
         <li>{{ $producto }}</li>
-    @endforeach
+
+
     <button type= "button">Agregar producto</button>
+    @endforeach
     
 </section>
 @endsection

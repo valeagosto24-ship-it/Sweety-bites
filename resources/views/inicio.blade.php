@@ -1,6 +1,10 @@
 @extends('layout.app')
 @section('titulo', 'inicio')
 @section('contenido')
+<section class="Banner">
+    
+
+</section>
 <section>
     <h3>Postres hechos con amor</h3>
     <h2>Pequeños placeres</h2>
@@ -14,10 +18,11 @@
     <h4>nuestros</h4>
     <h2>Productos destacados</h2>
 
-        @foreach ($produc as $produc)
+ @foreach ($produc as $produc)
         <li>{{ $produc }}</li>
+        <button type= "button">Agregar producto</button>
         @endforeach
-         <button type= "button">Agregar producto</button>
+              
 </section>
 
 <section>
