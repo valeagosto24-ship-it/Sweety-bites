@@ -10,18 +10,18 @@ class InicioController extends Controller
     {
         $nombreProyecto= 'Sweety Bites';
         
-        $descripción= 'Bienvenido a nuestra maravillosa aplicación';
+        $descripción= 'Postres artesanales, frescos y personalizados para cada antojo y ocasión especial.';
 
-        $modulos= [
-         'categorias',
-         'productos',
-         'usuarios',
+        $produc= [
+        'Postre de tres leches',
+        'Postre de granola',
+        'Pudin de chocolate'
         ];
 
-        return view('inicio', [ 
+        return view ('inicio', [
             'nombreProyecto'=> $nombreProyecto,
             'descripción'=> $descripción,
-            'modulos'=> $modulos
+            'produc'=> $produc
         ]);
 
     }

@@ -2,14 +2,19 @@
 @section('titulo', 'productos')
 @section('contenido')
 <section>
-    <h1>OLEEEEEE</h1>
+    <h3>Nuestro menú</h3>
+    <h2>Todos nuestros productos</h2>
+
+     @foreach ($modulos as $modulos)
+        <li>{{ $modulos }}</li>
+    @endforeach
+<br>
 
     @foreach ($productos as $producto)
         <li>{{ $producto }}</li>
     @endforeach
     <button type= "button">Agregar producto</button>
-
-    <p> oleeeeeeeeeeeee</p>
+    
 </section>
 @endsection
     
