@@ -22,9 +22,9 @@
 body { font-family: 'Poppins', sans-serif; margin: 50; background: #ffffff;}
 
 
-.encabezado {
+.encabezado {                                    
     display: flex;
-    align-items:center;
+    align-items:center;                           
     justify-content: space-between;
     padding: 10px 70px;
 }
@@ -271,4 +271,126 @@ body { font-family: 'Poppins', sans-serif; margin: 50; background: #ffffff;}
 .nosotros,
 .mision {
     margin-top: 0%;
+}
+
+.cuenta {
+    max-width: 520px;
+    margin: 40px auto;
+    padding: 30px 40px;
+    background: #fffaf3;
+    border-radius: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.cuenta h2,
+.cuenta .subtitulo {
+    text-align: center;
+}
+
+.cuenta h2 {
+    margin: 0 0 8px;
+}
+
+.cuenta .subtitulo {
+    margin: 0 0 24px;
+    color: #8a7d85;
+}
+
+.campo {
+    margin-bottom: 18px;
+}
+
+
+.campo input:focus {
+    outline: none;
+    border-color: #d6457f;
+}
+
+.fila {
+    display: flex;
+    gap: 16px;
+}
+
+.fila .campo {
+    flex: 1;
+}
+
+.boton-registro {
+    width: 100%;
+    padding: 14px;
+}
+
+.error {
+    margin: 4px 0 0;
+    color: #b5174a;
+    font-size: 0.85rem;
+}
+
+.exito {
+    text-align: center;
+    color: #2e7d32;
+}
+
+.separador {
+    margin: 20px 0 12px;
+    text-align: center;
+    color: #8a7d85;
+}
+
+.iniciar {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.iniciar a {
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.Session {
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 30px 40px;
+    background: white;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.logo-session{
+    width: 70px;
+}
+
+.lema {
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.campo-inicio {
+    text-align: left;
+    margin-bottom: 16px;
+}
+
+.campo-inicio label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.campo-inicio input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.Session a {
+    color: black;
+}
+
+.error {
+    margin: 4px 0 0;
+    color: #b5174a;
+    font-size: 0.85rem;
+}
+
+.exito {
+    color: #2e7d32;
 }

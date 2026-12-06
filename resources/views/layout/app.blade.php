@@ -19,6 +19,8 @@
             <a href="{{ route('productos') }}">Productos</a>
             <a href="{{ route('nosotros') }}">Nosotros</a>
             <a href="{{ route('contacto') }}">Contacto</a>
+            <a href="{{ route('registro') }}">Registro</a>
+            <a href="{{ route('iniciosesion') }}">Inicio Sesion</a>
         </nav>
     </header>
 
