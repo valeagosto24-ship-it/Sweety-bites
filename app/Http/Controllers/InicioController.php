@@ -8,7 +8,7 @@ class InicioController extends Controller
 {
     public function index()
     {
-        $nombreProyecto= 'Sweety Bites';
+        $nombreProyecto= '';
         
         $descripción= 'Postres artesanales, frescos y personalizados para cada antojo y ocasión especial.';
 

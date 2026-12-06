@@ -11,9 +11,9 @@
 </head>
 <body>
     
-
     <header class="encabezado">
-        <h1>{{ $nombreProyecto ?? 'Sweety Bites'}}</h1> 
+            <img src="{{ asset('Images/Tres-leches.jpg')}}" alt="Log-SB" class="Logo">
+        <h1>{{ $nombreProyecto ?? ''}}</h1> 
         <nav aria-label="Navegación principal">
             <a href="/inicio">Inicio</a>
             <a href="{{ route('productos') }}">Productos</a>
@@ -27,6 +27,7 @@
     </main>
 
     <footer class="pie">
+       
         <div class="pie-columnas">
             <div>
                 <h3>Contacto</h3>
@@ -55,6 +56,7 @@
         </div>
 
         <div class="pie-marca">
+             <img src="{{ asset('Images/Tres-leches.jpg')}}" alt="Log-SB" class="Logo">
             <span>Sweety Bites</span>
         </div>
     </footer>

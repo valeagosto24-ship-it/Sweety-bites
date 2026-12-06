@@ -19,23 +19,24 @@
     --sombra: 0 8px 24px rgba(214, 51, 108, 0.12);
 }
 
-body { font-family: 'Poppins', sans-serif; margin: 0; background: #3a2b2e;}
+body { font-family: 'Poppins', sans-serif; margin: 50; background: #ffffff;}
 
 
 .encabezado {
     display: flex;
-    align-items: center;
+    align-items:center;
     justify-content: space-between;
-    padding: 10px 80px;
+    padding: 10px 70px;
 }
-.encabezado .logo { width: 500px; }
-.encabezado nav { display: flex; gap: 40px; }
+.encabezado .Logo { width: 200px; }
+.encabezado nav { display: flex; gap: 0; }
 .encabezado nav a {
     text-decoration: none;
     color: #2b2b3a;
     font-weight: 500;
     padding-bottom: 4px;
     border-bottom: 2px solid transparent;
+    margin-right: 78px;
 }
 
 .encabezado nav a:hover,
@@ -102,3 +103,83 @@ body { font-family: 'Poppins', sans-serif; margin: 0; background: #3a2b2e;}
     color: #8a7d85;
 }
 .pie-marca img { width: 28px; opacity: 0.7; }
+
+.banner-1 {
+    text-align: 50px;
+    font-family:'DM Serif Display', serif;
+    padding: 60px 20px;
+}
+
+
+.banner-1 {  
+    background-color: #fed0cc; 
+}
+
+.banner-2 {
+    text-align:justify;
+    font-family:'DM Serif Display', serif;
+    padding: 60px 20px;
+}
+
+.banner-2 {
+    background-color: #fed0cc;
+}
+
+.Our-product {
+    text-align: center;
+    padding: 10px;
+}
+
+.Our-product h4 {
+    margin: 10px 0 0;
+}
+
+.Our-product h2 {
+    margin: 0 0 30px;
+}
+.products {
+    display:grid;
+    grid-template-rows: auto auto;
+    grid-auto-flow: column;
+    justify-content:center;
+    justify-items: center;
+    column-gap: 50px;
+    row-gap: 12px;
+}
+
+.products li {
+    list-style: none;
+}
+
+.Our-garan {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 30px 20px;
+}
+
+.Our-garan div {
+    text-align: center;
+}
+
+.Our-garan h4,
+.Our-garan h6 {
+    margin: 0 0 3px;
+}
+
+.Our-garan h6 {
+    text-decoration:none;
+    color: #8a7d80;
+    font-weight: normal;
+}
+
+.Our-product,
+.banner-2,
+.Our-garan {
+    margin-top: 50px;
+}
+
+.Our-garan,
+.pie {
+    margin-top: 25px;
+}
